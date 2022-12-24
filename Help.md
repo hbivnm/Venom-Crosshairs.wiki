@@ -13,7 +13,7 @@
 10. When checked, will add the crosshair to selected weapon AND all _miscellaneous_ weapons for every class.
 11. Add crosshair to config.
 12. Removes all selected crosshairs from preview list.
-13. Preview list of currently chosen crosshairs for each weapon (multi-selected by holding CTRL or SHIFT when selecting crosshairs).
+13. Preview list of currently chosen crosshairs for each weapon (multi-selection available by holding CTRL or SHIFT when selecting crosshairs with left mouse button).
 14. Change the explosion effect for every explosion weapon chosen.
 15. As label of button reads, will install (if no old TF2WSC config previously exists) the configured crosshairs or update the currently existing config.
 16. Will remove any old TF2WSC config and install a fresh one with chosen crosshairs.
