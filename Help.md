@@ -1,5 +1,5 @@
 # Buttons and settings explained
-![TF2WSC b6.1 buttons and settings](https://i.imgur.com/kpaXEit.png)
+![TF2WSC b6.1 buttons and settings](https://i.imgur.com/gxFF0Hi.png)
 
 1. This lets you choose the path to "Team Fortress 2", this is essential so TF2WSC knows where to put the config file.
 2. Choose class.
@@ -21,6 +21,7 @@
 18. Hyperlink to the [TF2WeaponSpecificCrosshairs](https://github.com/hbivnm/TF2WeaponSpecificCrosshairs) repository.
 19. Hyperlink to the creator's Steam profile.
 20. Open/Close debugging console.
+21. Hyperlink to the repo wiki.
 
 # "Sanity check failed!"
 If the sanity check failed you will be prompted with an error message.
