@@ -1,6 +1,8 @@
-Big thanks to the following people for significantly helping me in development ❤️
+# SPECIAL THANKS
 * [0mger](https://steamcommunity.com/profiles/76561198053615827) - Early feedback and suggestions
 * [Kanga](https://steamcommunity.com/profiles/76561198159217070) - Limit testing, feedback and suggestions
 * [Pijuka](https://steamcommunity.com/profiles/76561198083063005) - Suggestions
 * [depictable](https://steamcommunity.com/profiles/76561198208235537) - Suggestions
 * [shinso](https://steamcommunity.com/profiles/76561198169153665) - Bug hunter and suggestions
+
+A big thank you to these people for significantly helping me during beta development ❤️
