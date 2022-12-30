@@ -1,0 +1,24 @@
+# Error: sanity1
+> The specified TF2 path does not seem to exist. Did you set the correct path?
+
+Make sure that the path/directory you have entered/chosen actually exists.
+
+# Error: sanity2
+> The specified TF2 path does not contain "hl2.exe". Did you set the correct path?
+
+The correct directory to choose is `/Team Fortress 2`, and not `/tf`.
+
+# Error: sanity3
+> Could not find "vtf2tga.exe". Please verify game files.
+
+`vtf2tga.exe` exists in `/Team Fortress 2/bin`, this executable converts `.vtf`-files into `.tga`-files and is essential to render previews of crosshairs.
+
+# Error: sanity4
+> Could not find "tier0.dll". Please verify game files.
+
+`tier0.dll` seems to be used by `vtf2tga.exe`.
+
+# Error: sanity5
+> Could not find "ffmpeg.exe". Please download the latest release of TF2WSC. (If that doesn't work create GitHub issue.)
+
+`ffmpeg.exe` is used in TF2WSC to create `.png` previews of crosshairs.
