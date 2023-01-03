@@ -1,4 +1,4 @@
-![TF2WSC b8.0 buttons and settings](https://i.imgur.com/ao7z8wV.png)
+![TF2WSC b8.0 buttons and settings]()
 
 1. This lets you choose the path to "Team Fortress 2", this is essential so TF2WSC knows where to put the config file.
 2. Choose class.
