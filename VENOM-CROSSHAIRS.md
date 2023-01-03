@@ -1,6 +1,6 @@
-![TF2WSC b8.0 buttons and settings]()
+![Venom Crosshairs b8.0 buttons and settings]()
 
-1. This lets you choose the path to "Team Fortress 2", this is essential so TF2WSC knows where to put the config file.
+1. This lets you choose the path to "Team Fortress 2", this is essential so Venom Crosshairs knows where to create the config file.
 2. Choose class.
 3. Choose weapon.
 4. Choose crosshair.
@@ -14,10 +14,10 @@
 12. Removes all selected crosshairs from preview list.
 13. Preview list of currently chosen crosshairs for each weapon (multi-selection available by holding CTRL or SHIFT when selecting crosshairs with left mouse button).
 14. Change the explosion effect for every explosion weapon chosen.
-15. As label of button reads, will install (if no old TF2WSC config previously exists) the configured crosshairs or update the currently existing config.
-16. Will remove any old TF2WSC config and install a fresh one with chosen crosshairs.
-17. Will update the crosshair list and download missing crosshairs from the public crosshair [repo](https://github.com/hbivnm/TF2WSC-Crosshairs).
-18. Hyperlink to the [TF2WeaponSpecificCrosshairs](https://github.com/hbivnm/TF2WeaponSpecificCrosshairs) repository.
+15. As label of button reads, will install (if no old Venom Crosshairs config previously exists) the configured crosshairs or update the currently existing config.
+16. Will remove any old Venom Crosshairs config and install a fresh one with chosen crosshairs.
+17. Will update the crosshair list and download missing crosshairs from the public crosshair [repo](https://github.com/hbivnm/Venom-Crosshairs-List).
+18. Hyperlink to the [Venom Crosshairs](https://github.com/hbivnm/Venom-Crosshairs) repository.
 19. Hyperlink to the creator's Steam profile.
 20. Open/Close debugging console.
 21. Hyperlink to the repo wiki.
