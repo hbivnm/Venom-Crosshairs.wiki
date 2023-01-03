@@ -1,4 +1,4 @@
-![Small banner](https://i.imgur.com/fXg5Mv9.png)
+![Sidebar banner](https://i.imgur.com/RqsJPAJ.png)
 
 # [❓ HELP](https://github.com/hbivnm/Venom-Crosshairs/wiki/HELP)
 * [VENOM CROSSHAIRS](https://github.com/hbivnm/Venom-Crosshairs/wiki/VENOM-CROSSHAIRS)
