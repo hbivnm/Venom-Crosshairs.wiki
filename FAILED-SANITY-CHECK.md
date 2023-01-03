@@ -6,12 +6,12 @@ Make sure that the path/directory you have entered/chosen actually exists.
 # Error: sanity2
 > The specified TF2 path does not contain "hl2.exe". Did you set the correct path?
 
-The correct directory to choose is `/Team Fortress 2`, and not `/tf`.
+The correct directory to choose is `\Team Fortress 2`, and not `\tf`.
 
 # Error: sanity3
 > Could not find "vtf2tga.exe". Please verify game files.
 
-`vtf2tga.exe` exists in `/Team Fortress 2/bin`, this executable converts `.vtf`-files into `.tga`-files and is essential to render previews of crosshairs.
+`vtf2tga.exe` exists in `\Team Fortress 2\bin`, this executable converts `.vtf`-files into `.tga`-files and is essential to render previews of crosshairs.
 
 # Error: sanity4
 > Could not find "tier0.dll". Please verify game files.
