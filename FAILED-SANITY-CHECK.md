@@ -19,6 +19,6 @@ The correct directory to choose is `\Team Fortress 2`, and not `\tf`.
 `tier0.dll` seems to be used by `vtf2tga.exe`.
 
 # Error: sanity5
-> Could not find "ffmpeg.exe". Please download the latest release of TF2WSC. (If that doesn't work create GitHub issue.)
+> Could not find "ffmpeg.exe". Please download the latest release of Venom Crosshairs. (If the issue persist please create a GitHub issue.)
 
-`ffmpeg.exe` is used in TF2WSC to create `.png` previews of crosshairs.
+`ffmpeg.exe` is used in Venom Crosshairs to create `.png` previews of crosshairs.
