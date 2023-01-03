@@ -28,3 +28,9 @@
 > **syrus**
 > 
 > 10/10 would recommend
+
+> **depi**
+> 
+> god tier stuff + very easy to use
+> 
+> open ---> prem with the right crosshairs ppl!!!
