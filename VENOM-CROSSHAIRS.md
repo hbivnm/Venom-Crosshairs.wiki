@@ -5,7 +5,7 @@
 3. Choose weapon.
 4. Choose crosshair.
 5. Cycle through the crosshairs, an easier form to browse available crosshairs.
-6. "Add to ONLY _class_", this checkbox toggles other checkboxes between "ALL" and "ALL _class_".
+6. "Add ONLY to _class_", this checkbox toggles other checkboxes between "ALL" and "ALL _class_".
 7. When checked, will add the crosshair to "ALL" (or "ALL _class_") primary weapons.
 8. When checked, will add the crosshair to "ALL" (or "ALL _class_") secondary weapons.
 9. When checked, will add the crosshair to "ALL" (or "ALL _class_") melee weapons.
