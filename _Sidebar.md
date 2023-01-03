@@ -8,4 +8,4 @@
 # ❤️ CREDITS
 * [CREDITS](https://github.com/hbivnm/Venom-Crosshairs/wiki/CREDITS)
 * [ORIGINAL IDEA](https://github.com/hbivnm/Venom-Crosshairs/wiki/ORIGINAL-IDEA)
-* [REVIEWS](https://github.com/hbivnm/Venom-Crosshairs/wiki/ORIGINAL-IDEA)
+* [REVIEWS](https://github.com/hbivnm/Venom-Crosshairs/wiki/REVIEWS)
