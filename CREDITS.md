@@ -5,4 +5,4 @@
 * [depictable](https://steamcommunity.com/profiles/76561198208235537) - Suggestions
 * [shinso](https://steamcommunity.com/profiles/76561198169153665) - Bug hunter and suggestions
 
-A big thank you to these people for significantly helping me during beta development ❤️
+A big thank you to these people for significantly helping me shaping and redirecting this project towards the right way ❤️
