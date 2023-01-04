@@ -1,6 +1,6 @@
 **Q:** What does Venom Crosshairs specifically do?
 
-**A:** When installing a config through Venom Crosshairs, a new folder in `\tf\custom` called `TF2WeaponSpecificCrosshairs` will be created. This folder will contain crosshair materials and script files necessary for your chosen weapon specific crosshairs.
+**A:** When installing a config through Venom Crosshairs, a new folder in `\tf\custom` called `VenomCrosshairsConfig` will be created. This folder will contain crosshair materials and script files necessary for your chosen weapon specific crosshairs.
 
 ***
 
