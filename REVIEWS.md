@@ -34,3 +34,7 @@
 > god tier stuff + very easy to use
 > 
 > open ---> prem with the right crosshairs ppl!!!
+
+> **FTH**
+>
+> This program is crazy, come to think about it i won multiple seasons thx to this easy to use software and the crosshairs are crisp quality i cant miss.
