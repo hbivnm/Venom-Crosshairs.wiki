@@ -12,7 +12,7 @@
 
 **Q:** How do I add my own crosshairs to Venom Crosshairs?
 
-**A:** You can add your own crosshairs by copying the `.vmt`- and `.vft`-file to `\resources\materials` in TF2WSC. Once placed inside reload the crosshair list by clicking the arrows located in the top right corner.
+**A:** You can add your own crosshairs by copying the `.vmt`- and `.vft`-file to `\resources\materials` in Venom Crosshairs. Once placed inside reload the crosshair list by clicking the arrows located in the top right corner.
 
 ***
 
