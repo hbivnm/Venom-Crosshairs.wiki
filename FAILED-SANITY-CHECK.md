@@ -21,4 +21,4 @@ The correct directory to choose is `\Team Fortress 2`, and not `\tf`.
 # Error: sanity5
 > Could not find "ffmpeg.exe". Please download the latest release of Venom Crosshairs. (If the issue persist please create a GitHub issue.)
 
-`ffmpeg.exe` is used in Venom Crosshairs to create `.png` previews of crosshairs.
+`ffmpeg.exe` is used in Venom Crosshairs to create previews of crosshairs.
