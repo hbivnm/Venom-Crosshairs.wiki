@@ -22,3 +22,8 @@ The correct directory to choose is `\Team Fortress 2`, and not `\tf`.
 > Could not find "ffmpeg.exe". Please download the latest release of Venom Crosshairs. (If the issue persist please create a GitHub issue.)
 
 `ffmpeg.exe` is used in Venom Crosshairs to create previews of crosshairs.
+
+# Error: sanity6
+> Could not find "vpk.exe". Please verify game files.
+
+`vpk.exe` is used to detect "no explosion" `.vpk`-files (causes issues in combination with Venom Crosshairs config, see [FAQ](https://github.com/hbivnm/Venom-Crosshairs/wiki/FAQ)).
