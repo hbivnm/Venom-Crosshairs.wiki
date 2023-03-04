@@ -8,4 +8,4 @@
 A big thank you to these people for significantly helping me shaping and redirecting this project towards the right way ❤️
 
 # CROSSHAIR NOTICE
-The only crosshair that I (HbiVnm) have made is `ut99_1`. The rest if the crosshairs have been obtained through various download links, [teamfortress.tv](https://www.teamfortress.tv/forum/8/customization) threads or directly given to me.
+The only crosshair that I (HbiVnm) have made is `ut99_1`. The rest of the crosshairs have been obtained through various download links, [teamfortress.tv](https://www.teamfortress.tv/forum/8/customization) threads or directly given to me.
