@@ -1,4 +1,4 @@
-![Venom Crosshairs b8.0 buttons and settings](https://i.imgur.com/h67cuik.png)
+![Venom Crosshairs beta 12.0 buttons and settings](https://i.imgur.com/MKseg7R.png)
 
 1. This lets you choose the path to "Team Fortress 2", this is essential so Venom Crosshairs knows where to create the config file.
 2. Choose class.
@@ -19,6 +19,9 @@
 17. Will install a (or update current) Venom Crosshair config
 18. Hyperlink to the creator's Steam profile.
 19. Hyperlink to the [Venom Crosshairs](https://github.com/hbivnm/Venom-Crosshairs) repository.
-20. Will update the crosshair list and download missing crosshairs from the public crosshair [repo](https://github.com/hbivnm/Venom-Crosshairs-List).
-21. Hyperlink to the repo wiki.
-22. Open/Close debugging console.
+20. Open/Close settings panel.(https://github.com/hbivnm/Venom-Crosshairs-List).
+21. Open/Close debugging console.
+22. Will generate and update the crosshair list from local files.
+23. Will download and generate newly downloaded crosshairs from the public crosshair [repository](https://github.com/hbivnm/Venom-Crosshairs-List).
+24. Cycle through themes.
+25. Hyperlink to Venom Crosshair's wiki.
