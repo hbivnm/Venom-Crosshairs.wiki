@@ -1,6 +1,6 @@
 ## What does Venom Crosshairs specifically do?
 
-When installing a config through Venom Crosshairs, a new folder in `\tf\custom` called `VenomCrosshairsConfig` will be created.
+When installing a config through Venom Crosshairs, a new folder in `\tf\custom` called `_VenomCrosshairsConfig` will be created.
 
 This folder will contain crosshair material files and scripts necessary for your chosen weapon-specific crosshairs.
 
