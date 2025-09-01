@@ -1,14 +1,14 @@
 ## What does Venom Crosshairs specifically do?
 
-When installing a config through Venom Crosshairs, a new folder in `\tf\custom` called `_VenomCrosshairsConfig` will be created.
+When installing a config through Venom Crosshairs, a new folder in `\tf\custom` called `_VenomCrosshairsConfig` will be created. This folder will contain crosshair material files and scripts necessary for your chosen weapon-specific crosshairs.
 
-This folder will contain crosshair material files and scripts necessary for your chosen weapon-specific crosshairs.
+`\tf\custom` is the ONLY part of Team Fortress 2 that Venom Crosshairs will read/write to, more specifically Venom Crosshairs will not modify anything outside of the created `_VenomCrosshairsConfig` folder.
 
-## Soldier/Demoman weapon crosshairs are all default!
+## My Soldier/Demoman weapon crosshairs are all default!
 
-Remove any "no explosion" `.vpk`-files you might have from `\tf\custom`.
+Remove any "no explosion" `.vpk`-files you might have within `\tf\custom`.
 
-Setting explosion particles in the weapon scripts collide with all "no explosion" `.vpk`-files
+Setting explosion particles in the weapon scripts collide with all "no explosion" `.vpk`-files.
 
 ## How do I add my own crosshairs to Venom Crosshairs?
 
