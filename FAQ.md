@@ -18,6 +18,8 @@ Once placed inside, reload the crosshair list by opening the settings window (co
 
 Venom Crosshairs will take care of the rest (such as preview images).
 
+If you are still confused you can watch [this](https://www.youtube.com/watch?v=e5nlCwnYe9g) short tutorial video by [iMicro](https://www.youtube.com/@iMicro).
+
 ## How do I change color of the crosshairs?
 
 This is done through in-game commands `cl_crosshair_red`, `cl_crosshair_green` and `cl_crosshair_blue`.
