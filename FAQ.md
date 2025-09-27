@@ -12,7 +12,7 @@ Setting explosion particles in the weapon scripts collide with all "no explosion
 
 ## How do I add my own crosshairs to Venom Crosshairs?
 
-You can add your own crosshairs by copying the `.vmt`- and `.vft`-file to `\resources\materials` in Venom Crosshairs.
+You can add your own crosshairs by copying the `.vmt`- and `.vtf`-file to `\resources\materials` in Venom Crosshairs.
 
 Once placed inside, reload the crosshair list by opening the settings window (cogwheel) and clicking "Reload crosshairs".
 
