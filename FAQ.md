@@ -20,6 +20,12 @@ Venom Crosshairs will take care of the rest (such as preview images).
 
 If you are still confused you can watch [this](https://www.youtube.com/watch?v=e5nlCwnYe9g) short tutorial video by [iMicro](https://www.youtube.com/@iMicro).
 
+## I'm stuck at copying materials/adding scripts! What do I do?  
+
+If Venom Crosshairs is getting stuck during these steps, you need to make sure the related files (and the game itself) are completely closed.  
+
+Venom Crosshairs will be prevented from accessing files while they are open/in-use.
+
 ## How do I change color of the crosshairs?
 
 This is done through in-game commands `cl_crosshair_red`, `cl_crosshair_green` and `cl_crosshair_blue`.
